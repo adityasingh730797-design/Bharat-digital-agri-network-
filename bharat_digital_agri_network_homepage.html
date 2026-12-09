@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bharat Digital Agri Network — किसानों को खेती, बाजार और डिजिटल जानकारी से जोड़ने की पहल।">
+<title>Bharat Digital Agri Network</title>
+<style>
+:root{--green:#14532d;--leaf:#2f7d32;--lime:#eaf5e8;--gold:#f2a900;--ink:#183126;--muted:#5e7165;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:#fbfdfb;line-height:1.55}
+header{background:var(--white);border-bottom:1px solid #e4eee5;position:sticky;top:0;z-index:5}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--green);font-size:18px}
+.logo{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--lime);font-size:25px}
+nav{display:flex;gap:18px;align-items:center}nav a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+button,.btn{border:0;border-radius:10px;background:var(--green);color:white;padding:11px 16px;font-weight:700;cursor:pointer;text-decoration:none}
+.lang{background:#edf5ed;color:var(--green);border:1px solid #cfe2d0}
+.hero{background:linear-gradient(120deg,#f0f8ef,#fff 60%,#fff5df);padding:68px 0 58px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center}
+.kicker{color:var(--leaf);font-weight:800;letter-spacing:.5px}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.12;margin:12px 0;color:var(--green)}
+.hero p{font-size:18px;color:var(--muted);max-width:620px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.secondary{background:white;color:var(--green);border:1px solid #cfe2d0}
+.hero-art{min-height:270px;border-radius:28px;background:linear-gradient(145deg,#1c6535,#8dbd68);display:grid;place-items:center;color:white;text-align:center;padding:28px;box-shadow:0 18px 40px #1b563022}
+.hero-art .emoji{font-size:90px}.hero-art strong{font-size:24px;display:block}
+section{padding:58px 0}.section-title{text-align:center;margin:0 auto 30px;max-width:700px}
+h2{font-size:32px;color:var(--green);margin:0 0 8px}.section-title p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;border:1px solid #e2ece2;border-radius:18px;padding:24px;box-shadow:0 8px 24px #123d1510}
+.icon{font-size:34px}.card h3{color:var(--green);margin:10px 0 6px}.card p{color:var(--muted);margin:0}
+.steps{background:#f1f7f0}.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:white;border-radius:14px;padding:20px;border:1px solid #e1ece0}.num{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#e5f2e4;color:var(--green);font-weight:800}
+.note{font-size:13px;color:#6b786e;background:#fff9e9;border:1px solid #f3e4b8;border-radius:12px;padding:14px;margin-top:22px}
+.contact{background:var(--green);color:white;border-radius:22px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.contact h2{color:white}.contact p{color:#e0eee2;margin-bottom:0}
+footer{padding:24px 0;color:#637267;font-size:13px}
+@media(max-width:760px){nav{display:none}.hero-grid{grid-template-columns:1fr}.hero{padding:48px 0}.cards,.steps-grid{grid-template-columns:1fr}.contact{display:block}.contact .btn{display:inline-block;margin-top:15px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <div class="brand"><span class="logo">🌾</span><span>Bharat Digital<br>Agri Network</span></div>
+ <nav><a href="#services" data-hi="सेवाएँ" data-en="Services">सेवाएँ</a><a href="#how" data-hi="कैसे काम करेगा" data-en="How it works">कैसे काम करेगा</a><a href="#contact" data-hi="संपर्क" data-en="Contact">संपर्क</a></nav>
+ <button class="lang" id="toggle">English</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+ <div>
+  <div class="kicker" data-hi="किसानों को डिजिटल दुनिया से जोड़ने की पहल" data-en="Connecting farmers with the digital world">किसानों को डिजिटल दुनिया से जोड़ने की पहल</div>
+  <h1 data-hi="खेती से बाजार तक,<br>हम आपके साथ।" data-en="From farm to market,<br>we’re with you.">खेती से बाजार तक,<br>हम आपके साथ।</h1>
+  <p data-hi="कृषि उत्पादों की जानकारी, फसल के खरीदारों तक पहुँच और उपयोगी खेती-संबंधी डिजिटल सेवाएँ — एक ही जगह पर लाने का हमारा लक्ष्य है।" data-en="Our goal is to bring farm-input information, access to crop buyers, and useful digital farming services together in one place.">कृषि उत्पादों की जानकारी, फसल के खरीदारों तक पहुँच और उपयोगी खेती-संबंधी डिजिटल सेवाएँ — एक ही जगह पर लाने का हमारा लक्ष्य है।</p>
+  <div class="actions"><a class="btn" href="#services" data-hi="सेवाएँ देखें" data-en="Explore services">सेवाएँ देखें</a><a class="btn secondary" href="#contact" data-hi="हमसे संपर्क करें" data-en="Contact us">हमसे संपर्क करें</a></div>
+ </div>
+ <div class="hero-art"><div><div class="emoji">🌱🚜</div><strong>Bharat Digital Agri Network</strong><span data-hi="किसान की तरक्की, भारत की शक्ति।" data-en="Stronger farmers, stronger India.">किसान की तरक्की, भारत की शक्ति।</span></div></div>
+</div></section>
+<section id="services"><div class="wrap">
+ <div class="section-title"><h2 data-hi="हमारी सेवाएँ" data-en="Our services">हमारी सेवाएँ</h2><p data-hi="किसानों की जरूरतों को समझकर चरणबद्ध तरीके से सेवाएँ विकसित की जाएँगी।" data-en="Services will be developed step by step around farmers’ real needs.">किसानों की जरूरतों को समझकर चरणबद्ध तरीके से सेवाएँ विकसित की जाएँगी।</p></div>
+ <div class="cards">
+  <article class="card"><div class="icon">🛒</div><h3>Agri Store</h3><p data-hi="बीज, खाद, कृषि उपकरण और अन्य इनपुट की जानकारी तथा अधिकृत विक्रेताओं तक पहुँच।" data-en="Information on seeds, fertilizers, farm tools, and access to authorized sellers.">बीज, खाद, कृषि उपकरण और अन्य इनपुट की जानकारी तथा अधिकृत विक्रेताओं तक पहुँच।</p></article>
+  <article class="card"><div class="icon">🤝</div><h3>Farmer Marketplace</h3><p data-hi="किसानों को संभावित खरीदारों और व्यापारियों से जोड़ने में मदद।" data-en="Helping farmers connect with potential buyers and traders.">किसानों को संभावित खरीदारों और व्यापारियों से जोड़ने में मदद।</p></article>
+  <article class="card"><div class="icon">🤖</div><h3>Agri AI</h3><p data-hi="फसल, मौसम और कीट-रोग संबंधी उपयोगी जानकारी तक आसान पहुँच।" data-en="Easier access to useful crop, weather, pest, and disease information.">फसल, मौसम और कीट-रोग संबंधी उपयोगी जानकारी तक आसान पहुँच।</p></article>
+ </div>
+</div></section>
+<section class="steps" id="how"><div class="wrap">
+ <div class="section-title"><h2 data-hi="हम कैसे शुरुआत करेंगे?" data-en="How will we begin?">हम कैसे शुरुआत करेंगे?</h2><p data-hi="पहले स्थानीय किसानों की जरूरतें समझेंगे, फिर भरोसेमंद सेवाएँ जोड़ेंगे।" data-en="First understand local farmers’ needs, then add reliable services.">पहले स्थानीय किसानों की जरूरतें समझेंगे, फिर भरोसेमंद सेवाएँ जोड़ेंगे।</p></div>
+ <div class="steps-grid">
+  <div class="step"><span class="num">1</span><h3 data-hi="किसानों से बातचीत" data-en="Talk to farmers">किसानों से बातचीत</h3><p data-hi="स्थानीय समस्याएँ और प्राथमिकताएँ जानना।" data-en="Understand local problems and priorities.">स्थानीय समस्याएँ और प्राथमिकताएँ जानना।</p></div>
+  <div class="step"><span class="num">2</span><h3 data-hi="सही साझेदार" data-en="Trusted partners">सही साझेदार</h3><p data-hi="विक्रेताओं और खरीदारों की जानकारी सत्यापित करना।" data-en="Verify seller and buyer information.">विक्रेताओं और खरीदारों की जानकारी सत्यापित करना।</p></div>
+  <div class="step"><span class="num">3</span><h3 data-hi="छोटा पायलट" data-en="Small pilot">छोटा पायलट</h3><p data-hi="एक क्षेत्र में सेवा जाँचकर सुधार करना।" data-en="Test and improve the service in one area.">एक क्षेत्र में सेवा जाँचकर सुधार करना।</p></div>
+ </div>
+ <div class="note" data-hi="महत्वपूर्ण: यह शुरुआती वेबसाइट नमूना है। अभी यहाँ कोई वास्तविक खरीद-बिक्री, लाइव मंडी भाव, मौसम डेटा या AI निदान उपलब्ध नहीं है। उत्पादों और कृषि रसायनों की बिक्री केवल लागू नियमों और अधिकृत विक्रेताओं के माध्यम से ही होगी।" data-en="Note: This is an early website prototype. No live buying/selling, mandi prices, weather feed, or AI diagnosis is available yet. Any sale of farm inputs or crop-protection products must follow applicable rules and use authorized sellers.">महत्वपूर्ण: यह शुरुआती वेबसाइट नमूना है। अभी यहाँ कोई वास्तविक खरीद-बिक्री, लाइव मंडी भाव, मौसम डेटा या AI निदान उपलब्ध नहीं है। उत्पादों और कृषि रसायनों की बिक्री केवल लागू नियमों और अधिकृत विक्रेताओं के माध्यम से ही होगी।</div>
+</div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><h2 data-hi="हमसे जुड़ें" data-en="Connect with us">हमसे जुड़ें</h2><p data-hi="किसान, विक्रेता और संभावित साझेदार — अपनी रुचि साझा करें।" data-en="Farmers, sellers, and potential partners — share your interest.">किसान, विक्रेता और संभावित साझेदार — अपनी रुचि साझा करें।</p></div><a class="btn secondary" href="mailto:contact@example.com?subject=Bharat%20Digital%20Agri%20Network" data-hi="ईमेल लिखें" data-en="Write an email">ईमेल लिखें</a></div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Bharat Digital Agri Network · <span data-hi="प्रारंभिक वेबसाइट नमूना" data-en="Early website prototype">प्रारंभिक वेबसाइट नमूना</span></div></footer>
+<script>
+let en=false;const btn=document.getElementById('toggle');btn.addEventListener('click',()=>{en=!en;document.documentElement.lang=en?'en':'hi';document.querySelectorAll('[data-hi]').forEach(el=>{el.innerHTML=en?el.dataset.en:el.dataset.hi});btn.textContent=en?'हिंदी':'English'});document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
